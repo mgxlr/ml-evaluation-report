@@ -1,0 +1,8 @@
+# Data files stay out of the repository (download them, see README)
+data/
+*.csv
+# Jupyter and system clutter
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+.venv/
