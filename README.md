@@ -1,6 +1,6 @@
 # ML Evaluation Report — Bank Marketing
 
-**Business question:** can the bank call fewer customers and still find the ones who will subscribe to a term deposit?
+**Business question:** how many calls can the bank save and still reach 80 % of the subscribers to a term deposit?
 
 **Dataset:** UCI Bank Marketing, https://archive.ics.uci.edu/dataset/222/bank+marketing. Download the zip, take `bank-full.csv` and put it in a `data/` folder next to the notebook (`data/bank-full.csv`). The data is not committed.
 
